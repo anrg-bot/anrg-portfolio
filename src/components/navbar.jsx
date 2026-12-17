@@ -66,6 +66,9 @@ const Navbar = () => {
         <Link href="https://www.linkedin.com/in/anrg-macha" target="_blank" rel="noopener noreferrer">
           <Image src="/linkedin.png" alt="LinkedIn" width={24} height={24} />
         </Link>
+        <a href="/finance" target="_blank" rel="noopener noreferrer" aria-label="ANRG Vault">
+          <Image src="/finance.png" alt="ANRG Vault" width={24} height={24} />
+        </a>
       </div>
 
       {/* MOBILE MENU BUTTON */}
